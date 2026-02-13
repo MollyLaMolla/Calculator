@@ -101,3 +101,9 @@ cd Calculator
 
 # Open the calculator
 Open index.html in your browser
+```
+## 🌐 Live Demo
+[Try it here](https://mollylamolla.github.io/Calculator/)
+
+## 📄 License
+This project is licensed under the ISC License.
